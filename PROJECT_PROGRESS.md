@@ -1,5 +1,14 @@
 # Project Progress - SAM_Tas_Grasshopper (2026-Q4)
 
+## Q4 release merged into master (SAM_Tas_Grasshopper#17) - 2026-12-29
+
+- **PR/status:** [SAM_Tas_Grasshopper#17](https://github.com/SAM-BIM/SAM_Tas_Grasshopper/pull/17) merged into `master` at `f678ee2d71d2973c27888738c46a00e4bd2c3550` on 2026-12-29.
+- **Work:** promoted `release/2026-Q4` (`bc836d0c0e3bdb6f005cc6e6452dd2c5d7673960`) into `master` with a merge commit. The merge tree equals the release tree.
+- **Decisions:** the release branch is `sow/2026-Q4` without the internal agent and continuity files; other internal-looking documentation is retained, and non-essential documentation housekeeping is deferred to Q1 (owner, 2026-12-29).
+- **Validation:** push-to-`master` runs on the merge commit: [Build (Windows) success](https://github.com/SAM-BIM/SAM_Tas_Grasshopper/actions/runs/52552138432).
+- **Remaining gaps:** Not done, as instructed: installer, tags, publication, deployment, quarter freeze, Q1 bootstrap. `sow/2026-Q4` and `release/2026-Q4` are kept.
+- **Follow-up:** none for this merge. Installer, tags and publication remain a separate owner decision.
+
 ## Q4 engineering standards references closeout - 2026-10-16
 
 - **PR**: SAM-BIM/SAM_Tas_Grasshopper#15 -> `sow/2026-Q4`, **merged 2026-10-16**, merge commit `46eaf6793e4f114db36803bed5c27f8e72c6dcb6` pinned to approved head `df6eeeec2e72bc0c453cb8c0f338414140b296f8` (`--match-head-commit`). Part of a five-repository rollout (SAM_OCCT#79, SAM_OpenStudio#29, SAM_Tas#102, SAM_Tas_Grasshopper#15, SAM_Psychrometrics#13).
